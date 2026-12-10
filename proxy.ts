@@ -30,7 +30,7 @@ function logResponse(
   return response;
 }
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const start = Date.now();
   const requestTimestamp = new Date().toISOString();
   console.log(`=============================START=======================================`);
