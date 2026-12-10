@@ -35,4 +35,4 @@
 
 - Navigate to `/login` for the credential flow backed by `@ratio1/cstore-auth-ts`; successful POSTs to `/api/auth/login` issue the `r1-session` cookie and redirect back to the requested page.
 - Call `POST /api/auth/logout` to clear the session; the header logout button already wires this endpoint.
-- Middleware enforces auth on app routes, redirecting unauthenticated GET requests to `/login` and allowing a local override via the `x-mock-auth: allow` header for scripted testing.
+- The Next.js proxy (`proxy.ts`, formerly `middleware.ts`) enforces auth on app routes, redirecting unauthenticated GET requests to `/login` and allowing a local override via the `x-mock-auth: allow` header for scripted testing.
